@@ -3,7 +3,7 @@ export const profile = {
   role: "Frontend Engineer",
   stackLine: "React · TypeScript · Next.js",
   tagline:
-    "I like the parts of frontend most people hand to a library: canvas rendering, virtualised tables, text editors, focus management. Two years in. Right now I build the Ionic React app that monitors AC, lighting and CCTV on Vande Bharat trains.",
+    "A canvas whiteboard, a 100,000-row table, a block editor, an accessible component kit: each built from scratch, and every demo below runs in your browser. By day I build the Ionic React app that monitors AC, lighting and CCTV on Vande Bharat trains.",
   email: "harshrajput18@gmail.com",
   phone: "+91 7827960243",
   location: "New Delhi, India",
@@ -109,6 +109,25 @@ export const projects: Project[] = [
     stack: ["React", "TypeScript", "WAI-ARIA", "CSS variables", "Testing Library", "axe-core"],
     tags: ["Accessibility", "Testing"],
     shot: "/shots/halo.webp",
+  },
+];
+
+export const openSource = [
+  {
+    project: "Adobe React Spectrum",
+    title: "ListBox separators exposed invalid ARIA inside a listbox",
+    status: "Merged",
+    link: "https://github.com/adobe/react-spectrum/pull/11052",
+    ref: "PR #11052",
+    body: "Found with an axe-core audit of 251 stories, agreed the fix with the maintainer, shipped it with tests; approved by two Adobe maintainers and merged. Later reported a Spectrum 2 Calendar landmark bug (#11100).",
+  },
+  {
+    project: "Microsoft Fluent UI",
+    title: "Dropdown web component missing aria-expanded until first open",
+    status: "Merged",
+    link: "https://github.com/microsoft/fluentui/pull/37340",
+    ref: "PR #37340",
+    body: "Fixed the combobox's initial state and added Playwright tests that fail before and pass after. Two more accessibility PRs (#37341, #37342) approved.",
   },
 ];
 

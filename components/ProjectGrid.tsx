@@ -88,7 +88,7 @@ export default function ProjectList() {
             <h3 className="font-serif text-h3">{p.name}</h3>
             <p className="mt-1 text-small text-ink-2">{p.kind}</p>
           </div>
-          <div className="col-span-12 md:col-span-5">
+          <div className="col-span-12 md:col-span-4">
             <p className="text-body">{p.summary}</p>
             <p className="mt-3 text-small text-ink-2">{p.highlights[0]}</p>
             <div className="mt-3">
@@ -98,7 +98,7 @@ export default function ProjectList() {
               <Links p={p} />
             </div>
           </div>
-          <Shot project={p} className="col-span-12 aspect-[4/3] md:col-span-3" />
+          <Shot project={p} className="col-span-12 aspect-[4/3] md:col-span-4" />
         </li>
       ))}
     </ol>

@@ -6,6 +6,7 @@ import { profile } from "@/data/content";
 
 export const sections = [
   { id: "work", label: "Work" },
+  { id: "open-source", label: "Open source" },
   { id: "experience", label: "Experience" },
   { id: "skills", label: "Toolkit" },
   { id: "notes", label: "Notes" },
